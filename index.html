@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Software - Atividade Prática</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Teste de Software - Formulário Validado</h2>
+        
+        <form id="meuFormulario" onsubmit="event.preventDefault(); validarFormulario();">
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <input type="text" id="email" placeholder="Digite seu e-mail">
+            <input type="number" id="idade" placeholder="Digite sua idade">
+            
+            <button type="submit" id="btnEnviar">Enviar</button>
+        </form>
+        
+        <p id="mensagem"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
